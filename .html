@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>30 Day Hobby Challenge</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    padding:40px;
+}
+
+.container{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+}
+
+li{
+    list-style:none;
+    padding:8px;
+    border-bottom:1px solid #ddd;
+}
+
+input[type="checkbox"]{
+    transform:scale(1.3);
+    margin-right:10px;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>30 Day Hobby Challenge</h1>
+
+<ul id="todo">
+
+<li><input type="checkbox">Day 1 – Boxing fundamentals</li>
+<li><input type="checkbox">Day 2 – Reading a new genre</li>
+<li><input type="checkbox">Day 3 – Programming practice</li>
+<li><input type="checkbox">Day 4 – Learn a new language</li>
+<li><input type="checkbox">Day 5 – Chess study and game</li>
+<li><input type="checkbox">Day 6 – Digital graphic design</li>
+<li><input type="checkbox">Day 7 – Worldbuilding (create a fictional world)</li>
+<li><input type="checkbox">Day 8 – Long exploration walk</li>
+<li><input type="checkbox">Day 9 – Video editing</li>
+<li><input type="checkbox">Day 10 – Logic puzzles / Sudoku</li>
+<li><input type="checkbox">Day 11 – Sports skill training</li>
+<li><input type="checkbox">Day 12 – Debate practice</li>
+<li><input type="checkbox">Day 13 – Learn a magic trick</li>
+<li><input type="checkbox">Day 14 – Public speaking recording</li>
+<li><input type="checkbox">Day 15 – Drawing / sketching</li>
+<li><input type="checkbox">Day 16 – 3D modeling</li>
+<li><input type="checkbox">Day 17 – Game modding</li>
+<li><input type="checkbox">Day 18 – Speed typing practice</li>
+<li><input type="checkbox">Day 19 – Geography exploration</li>
+<li><input type="checkbox">Day 20 – Strategy game analysis</li>
+<li><input type="checkbox">Day 21 – Lock-picking practice</li>
+<li><input type="checkbox">Day 22 – Origami / paper crafting</li>
+<li><input type="checkbox">Day 23 – Calligraphy practice</li>
+<li><input type="checkbox">Day 24 – Mechanical tinkering</li>
+<li><input type="checkbox">Day 25 – Linux / OS customization</li>
+<li><input type="checkbox">Day 26 – Speed reading training</li>
+<li><input type="checkbox">Day 27 – Memory training</li>
+<li><input type="checkbox">Day 28 – Rubik's cube solving</li>
+<li><input type="checkbox">Day 29 – Urban exploration planning</li>
+<li><input type="checkbox">Day 30 – Hard logic puzzle challenge</li>
+
+</ul>
+</div>
+
+<script>
+
+const checkboxes = document.querySelectorAll("input[type='checkbox']");
+
+checkboxes.forEach((box, index) => {
+
+    const saved = localStorage.getItem("task"+index);
+    if(saved === "true"){
+        box.checked = true;
+        box.parentElement.classList.add("completed");
+    }
+
+    box.addEventListener("change", () => {
+
+        localStorage.setItem("task"+index, box.checked);
+
+        if(box.checked){
+            box.parentElement.classList.add("completed");
+        } else {
+            box.parentElement.classList.remove("completed");
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>30 Day Hobby Challenge</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    padding:40px;
+}
+
+.container{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+}
+
+li{
+    list-style:none;
+    padding:8px;
+    border-bottom:1px solid #ddd;
+}
+
+input[type="checkbox"]{
+    transform:scale(1.3);
+    margin-right:10px;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>30 Day Hobby Challenge</h1>
+
+<ul id="todo">
+
+<li><input type="checkbox">Day 1 – Boxing fundamentals</li>
+<li><input type="checkbox">Day 2 – Reading a new genre</li>
+<li><input type="checkbox">Day 3 – Programming practice</li>
+<li><input type="checkbox">Day 4 – Learn a new language</li>
+<li><input type="checkbox">Day 5 – Chess study and game</li>
+<li><input type="checkbox">Day 6 – Digital graphic design</li>
+<li><input type="checkbox">Day 7 – Worldbuilding (create a fictional world)</li>
+<li><input type="checkbox">Day 8 – Long exploration walk</li>
+<li><input type="checkbox">Day 9 – Video editing</li>
+<li><input type="checkbox">Day 10 – Logic puzzles / Sudoku</li>
+<li><input type="checkbox">Day 11 – Sports skill training</li>
+<li><input type="checkbox">Day 12 – Debate practice</li>
+<li><input type="checkbox">Day 13 – Learn a magic trick</li>
+<li><input type="checkbox">Day 14 – Public speaking recording</li>
+<li><input type="checkbox">Day 15 – Drawing / sketching</li>
+<li><input type="checkbox">Day 16 – 3D modeling</li>
+<li><input type="checkbox">Day 17 – Game modding</li>
+<li><input type="checkbox">Day 18 – Speed typing practice</li>
+<li><input type="checkbox">Day 19 – Geography exploration</li>
+<li><input type="checkbox">Day 20 – Strategy game analysis</li>
+<li><input type="checkbox">Day 21 – Lock-picking practice</li>
+<li><input type="checkbox">Day 22 – Origami / paper crafting</li>
+<li><input type="checkbox">Day 23 – Calligraphy practice</li>
+<li><input type="checkbox">Day 24 – Mechanical tinkering</li>
+<li><input type="checkbox">Day 25 – Linux / OS customization</li>
+<li><input type="checkbox">Day 26 – Speed reading training</li>
+<li><input type="checkbox">Day 27 – Memory training</li>
+<li><input type="checkbox">Day 28 – Rubik's cube solving</li>
+<li><input type="checkbox">Day 29 – Urban exploration planning</li>
+<li><input type="checkbox">Day 30 – Hard logic puzzle challenge</li>
+
+</ul>
+</div>
+
+<script>
+
+const checkboxes = document.querySelectorAll("input[type='checkbox']");
+
+checkboxes.forEach((box, index) => {
+
+    const saved = localStorage.getItem("task"+index);
+    if(saved === "true"){
+        box.checked = true;
+        box.parentElement.classList.add("completed");
+    }
+
+    box.addEventListener("change", () => {
+
+        localStorage.setItem("task"+index, box.checked);
+
+        if(box.checked){
+            box.parentElement.classList.add("completed");
+        } else {
+            box.parentElement.classList.remove("completed");
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
